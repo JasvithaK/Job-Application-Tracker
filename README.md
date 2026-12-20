@@ -126,3 +126,9 @@ job-application-tracker/
   - `client/src/App.jsx` shows an existing `set-state-in-effect` ESLint warning (client build passes; left untouched to avoid introducing regressions).
   - Screenshot filename retains a double extension (`screenshots/app-preview.png.jpg`) matching the image link in this `README.md`.
   - Minor UI formatting items in the demo view: the `Job Link` placeholder text clips slightly on desktop width, demo notes use mixed date formats (`12/9/26`, `31 Dec 2026`, `30 Apr 2027`), and the Genpact listing keeps the original plural title `Interns (JR10025124)`.
+
+## Known Limitations
+- Runs locally (`localhost`); not publicly deployed yet.
+- No user authentication or login in this version.
+- Tested with sample Hyderabad-based job entries rather than live job-board scraping.
+
